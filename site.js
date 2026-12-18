@@ -1,25 +1,11 @@
 {
   // ---------- Conteúdo em listas ----------
-  const recursos = [
-    ['Bíblia completa', 'Os 73 livros, com busca, filtro por Testamento, marca-texto, anotações e imagens de versículos para compartilhar.'],
-    ['Oração do dia', 'Uma oração para cada dia, com o versículo que a acompanha.'],
-    ['Santo Terço guiado', 'Os mistérios do dia, as contas que se colorem e a oração passando linha a linha.'],
-    ['Mãe que ora', 'Orações da mãe, reflexões, artigos e histórias de mulheres santas.'],
-    ['Para este momento', 'Cartões que mudam com a hora do dia, as datas da Igreja e a fase da sua maternidade.'],
-    ['Estudo bíblico', 'Planos de leitura com o dia de hoje e uma comemoração a cada dia concluído.'],
-    ['Minha semana com Deus', 'Um diário que se preenche sozinho com o que você reza e lê.'],
-    ['Lembretes de oração', 'Manhã, Ângelus, Hora da Misericórdia e noite, cada um abrindo a oração certa.'],
-    ['Palavra para Mim', 'Um capítulo sorteado para você, e um widget na tela do Android.'],
-    ['Modo noturno', 'Leitura confortável à noite, para as madrugadas com o bebê.'],
-  ];
   const fases = [
     'O salão do Chefão Morcego', 'O labirinto do morcego', 'A casa e o desafio final',
     'A floresta dos pequeninos', 'A jornada do lobo', 'O vale do fogo',
     'A floresta dos pássaros', 'O lago da ponte', 'O castelo da princesa',
   ];
   const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  document.getElementById('recursos').innerHTML =
-    recursos.map(([t, d]) => `<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('');
   document.getElementById('fases').innerHTML =
     fases.map((f) => `<li>${esc(f)}</li>`).join('') + '<li class="breve">A próxima fase está sendo desenhada</li>';
 
@@ -96,7 +82,7 @@
     const mudou = nome !== vistaAtual;
     document.querySelectorAll('[data-view]').forEach((v) => v.classList.toggle('ativa', v === vista));
     document.body.classList.toggle('em-casa', nome === 'inicio');
-    document.querySelectorAll('nav a').forEach((a) => {
+    document.querySelectorAll('header nav a').forEach((a) => {
       const h = a.getAttribute('href').slice(1);
       if (h === id || (h === 'inicio' && nome === 'inicio' && id === 'inicio')) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
@@ -108,7 +94,13 @@
       if (mudou && nome === 'inicio') tocarLogo();
       requestAnimationFrame(() => alvo.scrollIntoView({ behavior: mudou ? 'instant' : 'smooth' }));
     }
-    const titulos = { inicio: 'Estúdio Olea', 'biblia-para-maes': 'Bíblia para Mães · Estúdio Olea', 'lenda-dos-desafios': 'A Lenda dos Desafios · Estúdio Olea' };
+    const titulos = {
+      inicio: 'Estúdio Olea',
+      'biblia-para-maes': 'Bíblia para Mães · Estúdio Olea',
+      'lenda-dos-desafios': 'A Lenda dos Desafios · Estúdio Olea',
+      'reino-encantado': 'Reino Encantado Contos · Estúdio Olea',
+      'tres-porquinhos-atividades': 'Atividades dos Três Porquinhos · Estúdio Olea',
+    };
     document.title = titulos[nome];
     vistaAtual = nome;
   }

@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Estúdio Olea</title>
-<meta name="claude:search" content="Site do Estúdio Olea, estúdio de soluções digitais: aplicativos, e-books, vídeos, imagens e literatura. A página abre com a logo sendo escrita e as duas azeitonas do infinito olhando para quem visita e piscando. Mostra o projeto Bíblia para Todos, a página do app Bíblia para Mães com a política de privacidade e a página do jogo A Lenda dos Desafios.">
-<meta name="description" content="Estúdio Olea: aplicativos, e-books, vídeos, imagens e histórias, com fé, família e boa literatura.">
+<meta name="claude:search" content="Site do Estúdio Olea, estúdio de criação de projetos digitais e conteúdos. A página abre com a logo sendo escrita e as duas azeitonas do infinito olhando para quem visita e piscando. Mostra quatro projetos: o app Bíblia para Mães (com a política de privacidade), o jogo A Lenda dos Desafios, o canal Reino Encantado Contos no YouTube e o e-book de atividades dos Três Porquinhos, com versão gratuita e versão completa na Hotmart.">
+<meta name="description" content="Estúdio Olea: ideias que ganham vida, histórias que criam conexões. Aplicativos, e-books, vídeos, jogos e conteúdo educativo.">
 <link rel="icon" href="img/icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,13 +13,15 @@
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body class="em-casa">
+<a class="pular-conteudo" href="#projetos" data-ir="inicio">Ir para os projetos</a>
 <header>
   <div class="miolo">
     <a href="#inicio" class="marca" data-casa aria-label="Estúdio Olea, início"></a>
     <nav aria-label="Principal">
       <a href="#inicio" data-casa>Início</a>
-      <a href="#produtos" data-ir="inicio">Produtos</a>
+      <a href="#projetos" data-ir="inicio">Projetos</a>
       <a href="#estudio" data-ir="inicio">O estúdio</a>
+      <a href="#fazemos" data-ir="inicio">O que fazemos</a>
       <a href="#contato" data-ir="inicio">Contato</a>
     </nav>
   </div>
@@ -31,69 +33,104 @@
     <svg class="ramo um" viewBox="0 0 400 260" aria-hidden="true"><use href="#ramo"/></svg>
     <svg class="ramo dois" viewBox="0 0 400 260" aria-hidden="true"><use href="#ramo"/></svg>
     <div class="miolo">
-      <h1 class="oculto">Estúdio Olea</h1>
       <canvas id="logo" role="img" aria-label="Logo do Estúdio Olea"></canvas>
-      <p class="frase depois">Soluções digitais feitas com fé, carinho pela família e amor pelas boas histórias.</p>
+      <h1 class="frase depois">Ideias que ganham vida. Histórias que criam conexões.</h1>
+      <p class="intro depois">Criamos experiências digitais, conteúdos e histórias que unem criatividade, tecnologia e propósito. Projetos feitos com cuidado, para aproximar pessoas daquilo que inspira, ensina e encanta.</p>
       <div class="botoes depois">
-        <a class="botao" href="#produtos" data-ir="inicio">Ver nossos produtos</a>
+        <a class="botao" href="#projetos" data-ir="inicio">Conheça nossos projetos</a>
         <a class="botao claro" href="#contato" data-ir="inicio">Fale conosco</a>
       </div>
     </div>
     <button class="pular" type="button" id="pular">Pular abertura</button>
   </div>
 
-  <section id="produtos">
+  <section id="projetos">
     <div class="miolo">
-      <p class="chamada">Nossos produtos</p>
-      <h2>O que estamos criando</h2>
+      <h2>Nossos projetos</h2>
+      <p class="lead">Cada projeto nasce de uma ideia e ganha forma com criatividade, dedicação e atenção aos detalhes. Conheça o que estamos criando.</p>
 
-      <article class="produto biblia">
-        <div class="texto">
-          <p class="chamada">Projeto</p>
-          <h3>Bíblia para Todos</h3>
-          <p>Uma família de aplicativos católicos para levar a Palavra de Deus e a oração para a rotina de cada pessoa, do jeito que a vida dela pede. O primeiro é para as mães, e outros estão a caminho.</p>
-          <div class="app">
-            <img src="img/biblia-icone.png" alt="Ícone do app Bíblia para Mães">
-            <div><strong>Bíblia para Mães</strong>Bíblia, oração do dia, terço guiado e companhia para cada fase da maternidade.</div>
+      <div class="cards">
+        <article class="card c-biblia">
+          <a class="capa" href="#biblia-para-maes" tabindex="-1" aria-hidden="true"><img src="img/biblia-capa.jpg" alt=""></a>
+          <div class="corpo">
+            <p class="chamada">Bíblia para Todos</p>
+            <h3><a href="#biblia-para-maes">Bíblia para Mães</a></h3>
+            <p>Bíblia, orações, terço guiado e reflexões para encontrar um momento de fé em meio à rotina da maternidade.</p>
+            <div class="botoes"><a class="botao" href="#biblia-para-maes">Conheça o projeto</a></div>
           </div>
-          <a class="botao vinho" href="#biblia-para-maes">Conhecer o Bíblia para Mães</a>
-        </div>
-        <div class="foto" role="img" aria-label="Mãe abraçando a filha ao pôr do sol"></div>
-      </article>
+        </article>
 
-      <article class="produto jogo">
-        <svg class="cena" data-cena viewBox="0 0 32 18" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilha em pixel art com o herói de coroa, o cachorro e um baú"></svg>
-        <div class="texto">
-          <p class="chamada">Jogo</p>
-          <h3>A Lenda dos Desafios</h3>
-          <p>Uma aventura em pixel art para jogar no celular ou no computador. Ilhas com labirintos, baús, chaves, bombas e chefões, em fases que nasceram de mapas desenhados à mão por uma criança.</p>
-          <a class="botao" href="#lenda-dos-desafios">Conhecer o jogo</a>
-        </div>
-      </article>
+        <article class="card c-jogo">
+          <a class="capa" href="#lenda-dos-desafios" tabindex="-1" aria-hidden="true"><svg class="cena" data-cena viewBox="0 0 32 18" preserveAspectRatio="xMidYMid slice"></svg></a>
+          <div class="corpo">
+            <p class="chamada">Jogo</p>
+            <h3><a href="#lenda-dos-desafios">A Lenda dos Desafios</a></h3>
+            <p>Uma aventura em pixel art que nasceu de mapas desenhados à mão e muita imaginação. Explore ilhas, descubra caminhos e supere desafios.</p>
+            <div class="botoes"><a class="botao" href="#lenda-dos-desafios">Conheça o jogo</a></div>
+          </div>
+        </article>
+
+        <article class="card c-reino">
+          <a class="capa" href="#reino-encantado" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/mL3ypbzY9Gg/hqdefault.jpg" alt="" loading="lazy"></a>
+          <div class="corpo">
+            <p class="chamada">Reino Encantado · Canal</p>
+            <h3><a href="#reino-encantado">Reino Encantado Contos</a></h3>
+            <p>As aventuras dos Três Porquinhos Tito, Titi e Mimi em vídeos cheios de imaginação e histórias para acompanhar.</p>
+            <div class="botoes"><a class="botao" href="https://youtube.com/@reinoencantadocontos" target="_blank" rel="noopener">Assistir no YouTube</a></div>
+          </div>
+        </article>
+
+        <article class="card c-reino">
+          <a class="capa" href="#tres-porquinhos-atividades" tabindex="-1" aria-hidden="true"><img src="img/ebook-colorir.jpg" alt="" loading="lazy"></a>
+          <div class="corpo">
+            <p class="chamada">Reino Encantado · E-book</p>
+            <h3><a href="#tres-porquinhos-atividades">E-book: Os Três Porquinhos</a></h3>
+            <p>Atividades pedagógicas inspiradas na história dos Três Porquinhos, com propostas lúdicas para aprender brincando.</p>
+            <p class="duas">Duas opções: uma versão gratuita e a versão completa na Hotmart.</p>
+            <div class="botoes">
+              <a class="botao" href="https://drive.google.com/file/d/1Qbm5IqbkisCc6qlTYt7DJYh4_jD0okoW/view" target="_blank" rel="noopener">Acessar versão gratuita</a>
+              <a class="botao claro" href="https://go.hotmart.com/E103685547D" target="_blank" rel="noopener">Ver versão completa</a>
+            </div>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
-  <section id="estudio" style="padding-top:24px">
+  <section id="estudio">
+    <div class="miolo estreito">
+      <h2>O estúdio</h2>
+      <h3>Criatividade com propósito</h3>
+      <p>O Estúdio Olea é um espaço de criação e desenvolvimento de projetos digitais.</p>
+      <p>Transformamos ideias em aplicativos, publicações, vídeos e experiências que unem tecnologia, imaginação e conteúdo de qualidade.</p>
+      <p>Nosso trabalho nasce do desejo de criar coisas que façam sentido: conteúdos que aproximam, histórias que encantam e ferramentas que tornam o cotidiano mais interessante.</p>
+      <p>Acreditamos que boas ideias merecem atenção, cuidado e espaço para florescer.</p>
+    </div>
+  </section>
+
+  <section id="fazemos" class="fundo-2">
     <div class="miolo">
-      <p class="chamada">O estúdio</p>
-      <h2>Feito com propósito</h2>
-      <p>O Estúdio Olea é um estúdio de desenvolvimento de soluções digitais. Criamos conteúdos de fé e família e também de literatura, com histórias infantis e romances.</p>
+      <h2>O que fazemos</h2>
       <div class="fazemos">
         <div>
-          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="11" y="3" width="18" height="34" rx="4"/><path d="M18 32h4"/></svg>
-          <h3>Aplicativos</h3><p>Apps para Android e iPhone, simples de usar e cuidadosos com os seus dados.</p>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="11" y="3" width="18" height="34" rx="4"/><path d="M18 32h4"/></svg>
+          <h3>Aplicativos</h3><p>Ideias transformadas em experiências digitais. Desenvolvemos aplicativos funcionais, intuitivos e pensados para facilitar o dia a dia.</p>
         </div>
         <div>
-          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M20 9c-4-3-9-4-15-3v26c6-1 11 0 15 3 4-3 9-4 15-3V6c-6-1-11 0-15 3zM20 9v26"/></svg>
-          <h3>E-books</h3><p>Livros digitais de fé, de família e de formação, prontos para ler em qualquer tela.</p>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M20 9c-4-3-9-4-15-3v26c6-1 11 0 15 3 4-3 9-4 15-3V6c-6-1-11 0-15 3zM20 9v26"/></svg>
+          <h3>E-books e publicações digitais</h3><p>Conhecimento, inspiração e boas histórias em formatos digitais, com conteúdo e apresentação cuidadosamente elaborados.</p>
         </div>
         <div>
-          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="4" y="9" width="32" height="22" rx="4"/><path d="M17 15l8 5-8 5z"/></svg>
-          <h3>Vídeos e imagens</h3><p>Conteúdo visual para redes sociais, canais e materiais de evangelização.</p>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="9" width="32" height="22" rx="4"/><path d="M17 15l8 5-8 5z"/></svg>
+          <h3>Vídeos e imagens</h3><p>Conteúdo visual para comunicar ideias, contar histórias e transmitir mensagens em diferentes plataformas.</p>
         </div>
         <div>
-          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M28 5l7 7-18 18-9 2 2-9z"/><path d="M24 9l7 7"/></svg>
-          <h3>Literatura</h3><p>Histórias infantis e romances, escritos para encantar e deixar algo bom no coração.</p>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="12" width="34" height="18" rx="9"/><path d="M11 18v6M8 21h6"/><circle cx="27" cy="19" r="1.4" fill="currentColor"/><circle cx="31" cy="23" r="1.4" fill="currentColor"/></svg>
+          <h3>Jogos e experiências interativas</h3><p>Mundos, personagens e desafios que transformam imaginação em experiências digitais envolventes.</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 5a10 10 0 0 0-6 18v4h12v-4A10 10 0 0 0 20 5z"/><path d="M15 32h10M17 36h6"/></svg>
+          <h3>Conteúdo educativo</h3><p>Materiais que estimulam a curiosidade, a criatividade e a aprendizagem por meio de histórias e atividades.</p>
         </div>
       </div>
     </div>
@@ -102,8 +139,12 @@
   <section id="contato" class="contato">
     <div class="miolo">
       <h2>Vamos conversar?</h2>
-      <p>Para parcerias, dúvidas sobre os nossos produtos ou para pedir autorização de uso dos nossos textos, escreva para:</p>
-      <a class="email" href="mailto:contato@estudioolea.com.br">contato@estudioolea.com.br</a>
+      <p>Uma boa ideia pode ser o começo de um grande projeto.</p>
+      <p>Se você deseja conhecer nossos trabalhos, conversar sobre uma parceria, esclarecer alguma dúvida ou solicitar autorização de uso de nossos conteúdos, entre em contato.</p>
+      <div class="botoes">
+        <a class="botao ouro" href="mailto:contato@estudioolea.com.br">Fale conosco</a>
+        <a class="email" href="mailto:contato@estudioolea.com.br">contato@estudioolea.com.br</a>
+      </div>
     </div>
   </section>
 </main>
@@ -114,22 +155,31 @@
     <div class="miolo">
       <div>
         <span class="selo">Em breve nas lojas</span>
+        <p class="chamada">Bíblia para Todos</p>
         <h1 class="allura">Bíblia para Mães</h1>
-        <p style="font-size:20px">Deus caminha com você em cada fase da maternidade.</p>
-        <p>O primeiro app do projeto Bíblia para Todos: a Bíblia completa, a oração do dia, o terço guiado e palavras de carinho para a gestação, o bebê e os filhos que crescem. Funciona sem internet e sempre retoma de onde você parou.</p>
+        <p class="subtitulo">Deus está presente em cada capítulo da sua maternidade.</p>
+        <p>A maternidade transforma a vida em muitas etapas. Entre descobertas, desafios e alegrias, a fé pode ser uma companhia em cada uma delas.</p>
+        <p>O Bíblia para Mães reúne a Bíblia, oração do dia, terço guiado e reflexões para acompanhar você desde a gestação até as diferentes fases da vida dos seus filhos.</p>
+        <p>Um espaço de fé para cultivar sua espiritualidade, mesmo nos dias mais corridos.</p>
         <div class="botoes">
           <a class="botao vinho" href="#privacidade">Política de privacidade</a>
           <a class="botao claro" href="#inicio" data-casa>Voltar ao estúdio</a>
         </div>
       </div>
-      <div class="foto" role="img" aria-label="Mãe abraçando a filha ao pôr do sol"></div>
+      <img class="foto" src="img/biblia-capa.jpg" alt="Mãe abraçando a filha ao pôr do sol">
     </div>
   </section>
 
   <section>
     <div class="miolo">
-      <h2>O que tem no app</h2>
-      <div class="grade" id="recursos"></div>
+      <h2>O que você encontra no app</h2>
+      <ul class="lista">
+        <li>Bíblia para ler no seu ritmo.</li>
+        <li>Oração do dia para começar ou encerrar a jornada com Deus.</li>
+        <li>Terço guiado para acompanhar seus momentos de oração.</li>
+        <li>Reflexões e mensagens para as diferentes fases da maternidade.</li>
+        <li>Leitura e recursos disponíveis sem conexão com a internet.</li>
+      </ul>
     </div>
   </section>
 
@@ -188,8 +238,11 @@
       <div>
         <span class="selo" style="background:#161b2e;color:#ffd23f">Em desenvolvimento</span>
         <h1>A Lenda dos Desafios</h1>
-        <p style="font-size:20px">Uma aventura em pixel art, vista de cima, para jogar no navegador do celular ou do computador.</p>
-        <p>Cada fase começou como um mapa desenhado à mão pelo filho da fundadora do estúdio, um fã dos videogames de aventura. Nós transformamos os desenhos em ilhas para explorar, com labirintos, baús, chaves, bombas e chefões.</p>
+        <p class="subtitulo">Toda grande aventura começa com uma ideia.</p>
+        <p>A Lenda dos Desafios é uma aventura em pixel art, criada a partir de mapas desenhados à mão por uma criança apaixonada por videogames.</p>
+        <p>O que começou como desenhos e ideias ganhou vida em um mundo de ilhas, caminhos misteriosos, tesouros e desafios.</p>
+        <p>Explore cada fase, descubra seus segredos, encontre novos caminhos e prepare-se para surpresas pelo percurso.</p>
+        <p>Uma aventura construída com imaginação, criatividade e muita diversão.</p>
         <div class="botoes">
           <span class="botao" aria-disabled="true">Em breve para jogar</span>
           <a class="botao claro" style="color:#ffd23f;box-shadow:inset 0 0 0 2px #ffd23f" href="#inicio" data-casa>Voltar ao estúdio</a>
@@ -201,14 +254,14 @@
 
   <section>
     <div class="miolo">
-      <h2>Como é o jogo</h2>
+      <h2>Explore o jogo</h2>
       <div class="grade">
-        <div><h3>Herói ou heroína</h3><p>Escolha quem vai viver a aventura e quem vai junto: um cachorro ou um gato, que dá dicas pelo caminho.</p></div>
-        <div><h3>Ilhas e labirintos</h3><p>Explore cada mapa, abra baús, encontre chaves e exploda paredes com bombas.</p></div>
-        <div><h3>Mini desafios</h3><p>Pequenos desafios e chefões guardam a passagem para a próxima fase.</p></div>
-        <div><h3>Lojinha</h3><p>As moedas do jogo compram itens na lojinha. Não há compras com dinheiro de verdade.</p></div>
-        <div><h3>Celular e computador</h3><p>Controles na tela para jogar no toque, ou pelo teclado no computador.</p></div>
-        <div><h3>Mapa do mundo</h3><p>As fases se ligam por um mapa, e novas fases chegam conforme os desenhos ficam prontos.</p></div>
+        <div><h3>Escolha seu personagem</h3><p>Escolha quem vai viver a aventura e tenha a companhia de um cachorro ou gato, que poderá oferecer dicas pelo caminho.</p></div>
+        <div><h3>Explore ilhas e labirintos</h3><p>Descubra passagens, abra baús, encontre chaves e desvende os mistérios de cada mapa.</p></div>
+        <div><h3>Supere desafios</h3><p>Encare desafios e chefões que guardam o caminho para novas descobertas.</p></div>
+        <div><h3>Visite a lojinha</h3><p>Use as moedas encontradas durante a aventura para adquirir itens.</p></div>
+        <div><h3>Jogue onde preferir</h3><p>Explore o mundo pelo celular ou pelo computador.</p></div>
+        <div><h3>Descubra o mapa do mundo</h3><p>As fases se conectam em uma jornada maior, que pode crescer à medida que novas aventuras forem criadas.</p></div>
       </div>
     </div>
   </section>
@@ -221,10 +274,81 @@
   </section>
 </main>
 
+<!-- REINO ENCANTADO CONTOS -->
+<main id="reino-encantado" data-view="reino-encantado">
+  <section class="topo-reino">
+    <div class="miolo">
+      <div>
+        <p class="chamada">Canal no YouTube</p>
+        <h1>Reino Encantado Contos</h1>
+        <p class="subtitulo">Histórias que encantam e despertam a imaginação.</p>
+        <p>No canal Reino Encantado Contos, os Três Porquinhos Tito, Titi e Mimi vivem aventuras que convidam as crianças a imaginar, acompanhar personagens e descobrir o prazer das histórias.</p>
+        <p>Os primeiros vídeos já estão no ar. Venha conhecer as aventuras dos três porquinhos e acompanhar as histórias do Reino Encantado!</p>
+        <div class="botoes">
+          <a class="botao" href="https://youtube.com/@reinoencantadocontos" target="_blank" rel="noopener">Assistir no YouTube</a>
+          <a class="botao claro" href="#inicio" data-casa>Voltar ao estúdio</a>
+        </div>
+      </div>
+      <img class="foto" src="https://i.ytimg.com/vi/mL3ypbzY9Gg/hqdefault.jpg" alt="Os Três Porquinhos em um vídeo do canal Reino Encantado Contos">
+    </div>
+  </section>
+
+  <section>
+    <div class="miolo">
+      <h2>Vídeos do canal</h2>
+      <div class="videos">
+        <a class="video" href="https://www.youtube.com/watch?v=mL3ypbzY9Gg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/mL3ypbzY9Gg/hqdefault.jpg" alt="" loading="lazy"><span>As novas casas dos Três Porquinhos</span></a>
+        <a class="video" href="https://www.youtube.com/watch?v=W9IyAPJ03BU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/W9IyAPJ03BU/hqdefault.jpg" alt="" loading="lazy"><span>Os Três Porquinhos e a Reforma de Natal</span></a>
+        <a class="video" href="https://www.youtube.com/watch?v=ZaKxldUnRzo" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/ZaKxldUnRzo/hqdefault.jpg" alt="" loading="lazy"><span>Os Três Porquinhos: construindo suas casas</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- E-BOOK OS TRÊS PORQUINHOS -->
+<main id="tres-porquinhos-atividades" data-view="tres-porquinhos-atividades">
+  <section class="topo-reino">
+    <div class="miolo">
+      <div>
+        <p class="chamada">E-book · Reino Encantado</p>
+        <h1>Atividades pedagógicas: Os Três Porquinhos</h1>
+        <p class="subtitulo">Uma história clássica que continua rendendo novas descobertas.</p>
+        <p>Inspirado na história dos Três Porquinhos, este e-book reúne atividades pedagógicas para explorar a narrativa de forma lúdica, estimular a criatividade e propor experiências de aprendizagem a partir dos personagens Tito, Titi e Mimi.</p>
+        <p>O material está disponível em duas versões: uma versão gratuita, oferecida para acesso por link nesta página, e a versão completa, disponível na Hotmart.</p>
+      </div>
+      <img class="foto folha" src="img/ebook-colorir.jpg" alt="Página para colorir com a coruja professora, do material gratuito dos Três Porquinhos">
+    </div>
+  </section>
+
+  <section>
+    <div class="miolo">
+      <h2>Escolha sua versão</h2>
+      <div class="versoes">
+        <div>
+          <h3>Versão gratuita</h3>
+          <p>Acesso ao material gratuito por meio do link abaixo.</p>
+          <a class="botao" href="https://drive.google.com/file/d/1Qbm5IqbkisCc6qlTYt7DJYh4_jD0okoW/view" target="_blank" rel="noopener">Acessar versão gratuita</a>
+        </div>
+        <div class="completa">
+          <h3>Versão completa</h3>
+          <p>Acesso à edição completa do e-book pela Hotmart.</p>
+          <a class="botao ouro" href="https://go.hotmart.com/E103685547D" target="_blank" rel="noopener">Conhecer a versão completa na Hotmart</a>
+        </div>
+      </div>
+      <p class="botoes" style="margin-top:28px"><a class="botao claro" href="#inicio" data-casa>Voltar ao estúdio</a></p>
+    </div>
+  </section>
+</main>
+
 <footer>
   <div class="miolo">
-    <span>© 2026 Estúdio Olea</span>
-    <span><a href="#privacidade">Privacidade do Bíblia para Mães</a> · <a href="mailto:contato@estudioolea.com.br">contato@estudioolea.com.br</a></span>
+    <span class="marca-rodape" role="img" aria-label="Estúdio Olea"></span>
+    <nav aria-label="Rodapé" class="links-rodape">
+      <a href="mailto:contato@estudioolea.com.br">contato@estudioolea.com.br</a>
+      <a href="https://youtube.com/@reinoencantadocontos" target="_blank" rel="noopener">YouTube: Reino Encantado Contos</a>
+      <a href="#privacidade">Política de Privacidade do Bíblia para Mães</a>
+    </nav>
+    <span>© Estúdio Olea. Todos os direitos reservados.</span>
   </div>
 </footer>
 
